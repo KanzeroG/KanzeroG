@@ -1,0 +1,54 @@
+name: Refresh portfolio PageSpeed
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/pagespeed.yml
+      - scripts/update-pagespeed.py
+  schedule:
+    - cron: '23 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: portfolio-pagespeed
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Audit kanzerog.site
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
+        with:
+          token: NOT_NEEDED
+          committer_token: NOT_NEEDED
+          user: KanzeroG
+          base: ""
+          plugin_pagespeed: "yes"
+          plugin_pagespeed_url: https://kanzerog.site/
+          plugin_pagespeed_token: ${{ secrets.PAGESPEED_TOKEN }}
+          plugins_errors_fatal: "yes"
+          config_output: json
+          filename: portfolio-pagespeed.json
+          output_action: none
+          retries: 1
+
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Update the profile with the verified performance score
+        run: python3 scripts/update-pagespeed.py /metrics_renders/portfolio-pagespeed.json
+      - name: Publish a changed score
+        run: |
+          if git diff --quiet -- README.md; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md
+          git commit -m 'Refresh portfolio PageSpeed score'
+          git push
