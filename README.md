@@ -16,12 +16,4 @@ I build AI-powered applications, developer tools, and workflows for Roblox Studi
 <img src="./assets/icons/luau.svg" width="19" height="19" alt="" valign="middle">&nbsp;Luau &nbsp;·&nbsp;
 <img src="./assets/icons/rust.svg" width="19" height="19" alt="" valign="middle">&nbsp;Rust
 
-## Recognition
-
-Claude Academy · [Claude Code 101](https://academy.claude.com/verify/f64f2c8432be9b1e382cbbfda83b897c) · [Claude Code in action](https://academy.claude.com/verify/e70a39bb0e94aeb1bbdb9f0d1395a9da)
-
-<!-- pagespeed:start -->
-[Portfolio performance · PageSpeed Insights](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fkanzerog.site%2F)
-<!-- pagespeed:end -->
-
 <!-- Toolkit logos are from Simple Icons: https://github.com/simple-icons/simple-icons/tree/16.15.0 -->
