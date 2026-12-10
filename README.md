@@ -4,7 +4,7 @@
 </p>
 
 **AI Developer &amp; Programmer**<br>
-I build AI-powered applications, developer tools, and workflows for Roblox Studio.
+I build AI-powered applications and developer tools.
 
 [Portfolio](https://kanzerog.site/) · [Projects](https://kanzerog.site/projects) · [LinkedIn](https://www.linkedin.com/in/fazaarrantisi) · [Email](mailto:fazaarrantisi@gmail.com)
 
