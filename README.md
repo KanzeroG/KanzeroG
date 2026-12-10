@@ -1,6 +1,6 @@
 <p>
-  <a href="https://kanzerog.site/#gh-dark-mode-only"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/kanzero-dark-still.svg"><img src="./kanzerog-profile.svg" alt="Kanzero" width="960" height="188"></picture></a>
-  <a href="https://kanzerog.site/#gh-light-mode-only"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/kanzero-light-still.svg"><img src="./assets/kanzero-light.svg" alt="Kanzero" width="960" height="188"></picture></a>
+  <a href="https://kanzerog.site/#gh-dark-mode-only"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/kanzero-dark-still.svg"><img src="./kanzerog-profile.svg" alt="Kanzero" width="960"></picture></a>
+  <a href="https://kanzerog.site/#gh-light-mode-only"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/kanzero-light-still.svg"><img src="./assets/kanzero-light.svg" alt="Kanzero" width="960"></picture></a>
 </p>
 
 **AI Developer &amp; Programmer**<br>
@@ -26,11 +26,11 @@ I build AI-powered applications, developer tools, and workflows for Roblox Studi
 
 ## Toolkit
 
-<img src="./assets/icons/typescript.svg" width="19" height="19" alt="" valign="middle">&nbsp;TypeScript &nbsp;·&nbsp;
-<img src="./assets/icons/python.svg" width="19" height="19" alt="" valign="middle">&nbsp;Python &nbsp;·&nbsp;
-<img src="./assets/icons/react.svg" width="19" height="19" alt="" valign="middle">&nbsp;React &nbsp;·&nbsp;
-<img src="./assets/icons/luau.svg" width="19" height="19" alt="" valign="middle">&nbsp;Luau &nbsp;·&nbsp;
-<img src="./assets/icons/rust.svg" width="19" height="19" alt="" valign="middle">&nbsp;Rust
+<img src="./assets/icons/typescript.svg" width="19" height="19" alt="" valign="middle">&#8288;&nbsp;TypeScript &nbsp;·&nbsp;
+<img src="./assets/icons/python.svg" width="19" height="19" alt="" valign="middle">&#8288;&nbsp;Python &nbsp;·&nbsp;
+<img src="./assets/icons/react.svg" width="19" height="19" alt="" valign="middle">&#8288;&nbsp;React &nbsp;·&nbsp;
+<img src="./assets/icons/luau.svg" width="19" height="19" alt="" valign="middle">&#8288;&nbsp;Luau &nbsp;·&nbsp;
+<img src="./assets/icons/rust.svg" width="19" height="19" alt="" valign="middle">&#8288;&nbsp;Rust
 
 ## Recognition
 
