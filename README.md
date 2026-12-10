@@ -1,5 +1,5 @@
 <p>
-  <a href="https://kanzerog.site/#gh-dark-mode-only"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/kanzero-dark-still.svg"><img src="./kanzerog-profile.svg" alt="Kanzero" width="960"></picture></a>
+  <a href="https://kanzerog.site/#gh-dark-mode-only"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/kanzero-dark-still.svg"><img src="./assets/kanzero-dark.svg" alt="Kanzero" width="960"></picture></a>
   <a href="https://kanzerog.site/#gh-light-mode-only"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/kanzero-light-still.svg"><img src="./assets/kanzero-light.svg" alt="Kanzero" width="960"></picture></a>
 </p>
 
