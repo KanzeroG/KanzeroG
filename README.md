@@ -1,7 +1,7 @@
 <!-- One self-contained animated SVG matching kanzerog.site; click anywhere to visit the portfolio. -->
 <p align="center">
   <a href="https://kanzerog.site/">
-    <img src="./assets/kanzerog-profile.svg" alt="M. Faza Ar Rantisi (@KanzeroG) | AI Developer &amp; Programmer | Practical AI apps, developer tools &amp; Roblox AI skills | Visit kanzerog.site" width="100%" />
+    <img src="./kanzerog-profile.svg" alt="M. Faza Ar Rantisi (@KanzeroG) | AI Developer &amp; Programmer | Practical AI apps, developer tools &amp; Roblox AI skills | Visit kanzerog.site" width="100%" />
   </a>
 </p>
 
